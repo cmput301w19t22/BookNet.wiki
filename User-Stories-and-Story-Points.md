@@ -1,3 +1,4 @@
+**Books**
 US 01.01.01
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). 
 Rationale: So that I can easily keep track of books that I have been, or will be, loaned out.
@@ -26,7 +27,7 @@ US 01.07.01
 As an owner, I want to delete a book in my books.
 Rationale: This would let me update borrows on what books I have available to loan out.
 
-User profile
+**User profile**
 
 US 02.01.01
 As an owner or borrower, I want a profile with a unique username and my contact information.
@@ -41,7 +42,7 @@ As an owner or borrower, I want to retrieve and show the profile of a presented 
 Rationale: This would let me know more about a lender or borrower, for example to contact them.
 
 
-Searching
+**Searching**
 
 US 03.01.01
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
