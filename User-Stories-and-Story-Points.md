@@ -227,4 +227,6 @@ US 10.04.01
 As an owner or borrower, I want to give a review to a owner/borrower after returning/receiving a book, at the end of the transaction.  
 Rationale: To ensure easy ability to reviewing a user.  
 Completed by Project Part 5  
-SP: 3  
+SP: 3 
+
+Google Drive Spreadsheet link to [Detailed Textual Use Cases](https://docs.google.com/spreadsheets/d/1TrDT_WWU2Yp6mAj2T1E8CvFK-x8jR5JtsQ-QKWNU4g4/edit?usp=sharing)
