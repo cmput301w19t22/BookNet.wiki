@@ -2,7 +2,7 @@ User: a person who uses or operates something, especially a computer or other ma
 - The person (owner/borrower) that will be using the application
 
 Book: a prose narrative of book length, typically representing character and action with some degree of realism.
-- The object that we will base the application around
+- The object of which the exchange will be the focus of the app
 
 User Profile: is a visual display of personal data associated with a specific user
 - The collection and display of user data in page format
