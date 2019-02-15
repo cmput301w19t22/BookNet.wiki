@@ -8,7 +8,7 @@ Self Described as:
 Rukkola - https://rukkola.hu/
 Self Described as: It actually works more like Couchsurfing because people offer and give away books for free and collect points in return. Those points can be used to picking books offered by others.
 
-http://borrowd.co/
+borrow'd - http://borrowd.co/
 Self Described as: borrow'd, makes it easy for students to rent out their textbooks to other students on college campuses! To lend a book, you simply scan the barcode of the book you want to list, add photos and pricing, and you're good to go! When someone wants to borrow your book, you'll be notified instantly. All payments are completed through the app, and all you have to do next is meet up with the borrower on campus.
 
 Book Crossing - https://www.bookcrossing.com/
