@@ -1,1 +1,1 @@
-![UML Diagram](https://drive.google.com/open?id=1NXYNLbsNuWPn-UEzFVjD2mlUxjuzoHkw)
+![UML Diagram](https://github.com/cmput301w19t22/BookNet/blob/jcalliho-patch-1/doc/UML%20Diagram.png?raw=true)
