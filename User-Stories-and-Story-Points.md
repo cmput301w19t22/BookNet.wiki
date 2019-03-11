@@ -28,29 +28,29 @@ SP: 2
 
 US 01.06.01  
 As an owner, I want to view and edit a book description in my books, so that I would be able to refine descriptions to ensure that borrows have accurate information.  
-Completed by Project Part 4  
+Completed by Project Part 5
 SP: 1  
 
 US 01.07.01  
 As an owner, I want to delete a book in my books, so that I can update borrowers on what books I have available to loan out.  
-Completed by Project Part 4  
+Completed by Project Part 5
 SP: 1  
 
 **User profile**
 
 US 02.01.01  
 As an owner or borrower, I want a profile with a unique username and my contact information, so that I can have a persistent account and contact others on the platform.  
-Completed by Project Part 4  
+Completed by Project Part 5
 SP: 2  
 
 US 02.02.01  
 As an owner or borrower, I want to edit the contact information in my profile, so that I can update my personal contact info as necessary when it changes.  
-Completed by Project Part 4  
+Completed by Project Part 5
 SP: 2  
 
 US 02.03.01  
 As an owner or borrower, I want to retrieve and show the profile of a presented username, so that I can know more about a lender or borrower (e.g. to contact them).  
-Completed by Project Part 4  
+Completed by Project Part 5
 SP: 4  
 
 
@@ -71,7 +71,7 @@ SP: 4
 
 US 04.01.01  
 As a borrower, I want to request a book that is not currently accepted or borrowed, so that I can let the owner of a book know that I want to borrow a book.  
-Completed by Project Part 4  
+Completed by Project Part 5  
 SP: 2  
 
 US 04.02.01  
@@ -81,12 +81,12 @@ SP: 4
 
 US 04.03.01  
 As an owner, I want to be notified of a request, so that I know when someone is interested in borrowing my book.  
-Completed by Project Part 4  
+Completed by Project Part 5  
 SP: 3  
 
 US 04.04.01  
 As an owner, I want to view all the requests on one of my books, so that I can know how much demand each book in my library is receiving, and pick which request to accept.  
-Completed by Project Part 4  
+Completed by Project Part 5  
 SP: 3  
 
 
@@ -95,21 +95,21 @@ SP: 3
 US 05.01.01  
 As an owner, I want to accept a request on one of my books (any other requests are declined), so that I can lend out a book to a single borrower of my choice.  
 Completed by Project Part 4  
-SP: 4  
+SP: 5  
 
 US 05.02.01  
 As an owner, I want to decline a request on one of my books, so that I can decline the requests of borrowers that I choose, if I do not want to lend them my book.  
-Completed by Project Part 4  
+Completed by Project Part 5  
 SP: 3  
 
 US 05.03.01  
 As a borrower, I want to be notified of an accepted request, so that I know I am able to borrow the book I requested.  
-Completed by Project Part 4  
+Completed by Project Part 5  
 SP: 3  
 
 US 05.04.01  
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username, so that I can get an overall view of the books which I have been approved to borrow.  
-Completed by Project Part 4  
+Completed by Project Part 5  
 SP: 4  
 
 
