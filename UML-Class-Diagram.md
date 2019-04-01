@@ -1,1 +1,1 @@
-![a](https://imgur.com/6kc1b5b)
+![a](https://github.com/cmput301w19t22/BookNet/blob/uml/doc/Part%205%20BookNet%20UML%20Diagram.png)
