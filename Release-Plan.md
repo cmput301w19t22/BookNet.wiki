@@ -21,25 +21,25 @@ _For more in-depth technical overview see the repositories GitHub issue tracker_
 
 | US-ID | Function |
 | --- | --- |
-| US 01.06.01 | Edit book descriptons |
-| US 01.07.01 | Delete owned books |
-| US 05.02.01 | Decline request |
-| US 05.03.01 | Notifications |
-| US 05.04.01 | View accepted books |
-| US 08.01.01 | Attachable photos |
-| US 08.02.01 | Remove photos |
-| US 08.03.01 | View photos |
+| `US 01.06.01` | Edit book descriptons |
+| `US 01.07.01` | Delete owned books |
+| `US 05.02.01` | Decline request |
+| `US 05.03.01` | Notifications |
+| `US 05.04.01` | View accepted books |
+| `US 08.01.01` | Attachable photos |
+| `US 08.02.01` | Remove photos |
+| `US 08.03.01` | View photos |
 
 ### **Week 1 || 25/03/19 - 01/04/19**
 
 | US-ID | Function |
 | --- | --- |
-| US 02.03.01 | Search by profile |
-| US 06.01.01 | ISBN lend |
-| US 06.02.01 | ISBN return |
-| US 09.01.01 | Specify location |
-| US 09.02.01 | View location |
-| US 10.01.01 | Profile reviews |
-| US 10.01.01 | See other's reviews |
-| US 10.01.01 | Review messages |
-| US 10.01.01 | Give review prompt |
+| `US 02.03.01` | Search by profile |
+| `US 06.01.01` | ISBN lend |
+| `US 06.02.01` | ISBN return |
+| `US 09.01.01` | Specify location |
+| `US 09.02.01` | View location |
+| `US 10.01.01` | Profile reviews |
+| `US 10.01.01` | See other's reviews |
+| `US 10.01.01` | Review messages |
+| `US 10.01.01` | Give review prompt |
