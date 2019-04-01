@@ -2,7 +2,7 @@ Week 1
 
 | US-ID | Function |
 | --- | --- |
-| US 01.05.01 | Book filtering |
+| 'US 01.05.01' | Book filtering |
 | US 02.01.01 | Profile Information |
 | US 02.02.01 | Edit profile info |
 | US 03.01.01 | Keyword search |
