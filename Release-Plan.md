@@ -6,6 +6,7 @@ Week 1
 | git diff | Show file differences that haven't been staged |
 
 Week 2
+
 | US-ID | Function |
 | --- | --- |
 | US 08.01.01 | Attachable photos |
