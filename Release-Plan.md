@@ -1,5 +1,6 @@
 # Project Part 5 Release Plan
 <hr>
+
 _For more in-depth technical overview see the repositories GitHub issue tracker_
 
 Week 1
