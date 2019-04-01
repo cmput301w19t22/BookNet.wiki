@@ -1,1 +1,1 @@
-![UML Diagram](https://www.docdroid.net/lfznLDQ/booknet-uml-diagram.pdf)
+![UML Class Diagram](https://docdro.id/lfznLDQ)![UML Diagram](https://www.docdroid.net/lfznLDQ/booknet-uml-diagram.pdf)
