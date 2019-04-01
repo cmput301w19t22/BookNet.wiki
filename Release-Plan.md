@@ -3,7 +3,7 @@
 
 _For more in-depth technical overview see the repositories GitHub issue tracker_
 
-**Week 1 | 11/03/19-17/03/19**
+### **Week 1 | 11/03/19-17/03/19**
 
 | US-ID | Function |
 | --- | --- |
