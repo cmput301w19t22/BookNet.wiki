@@ -1,7 +1,7 @@
 # Project Part 5 Release Plan
 <hr>
 
-_For more in-depth technical overview see the repositories GitHub issue tracker_
+_For more in-depth technical overview see the repositories [GitHub issue tracker](https://github.com/cmput301w19t22/BookNet/issues)_
 
 ### **Week 1 || 11/03/19 - 17/03/19**
 
