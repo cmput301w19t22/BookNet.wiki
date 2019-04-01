@@ -2,15 +2,15 @@ Week 1
 
 | US-ID | Function |
 | --- | --- |
-| 'US 01.05.01' | Book filtering |
-| US 02.01.01 | Profile Information |
-| US 02.02.01 | Edit profile info |
-| US 03.01.01 | Keyword search |
-| US 03.02.01 | Open book search |
-| US 04.01.01 | Request books |
-| US 04.02.01 | View requested books |
-| US 04.03.01 | Notifications |
-| US 04.04.01 | View book requests |
+| `US 01.05.01` | Book filtering |
+| `US 02.01.01` | Profile Information |
+| `US 02.02.01` | Edit profile info |
+| `US 03.01.01` | Keyword search |
+| `US 03.02.01` | Open book search |
+| `US 04.01.01` | Request books |
+| `US 04.02.01` | View requested books |
+| `US 04.03.01` | Notifications |
+| `US 04.04.01` | View book requests |
 
 Week 2
 
