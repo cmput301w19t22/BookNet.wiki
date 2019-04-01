@@ -3,7 +3,7 @@
 
 _For more in-depth technical overview see the repositories GitHub issue tracker_
 
-### **Week 1 | 11/03/19-17/03/19**
+### **Week 1 || 11/03/19 - 17/03/19**
 
 | US-ID | Function |
 | --- | --- |
@@ -17,7 +17,7 @@ _For more in-depth technical overview see the repositories GitHub issue tracker_
 | `US 04.03.01` | Notifications |
 | `US 04.04.01` | View book requests |
 
-Week 2
+### **Week 2 || 18/03/19 - 24/03/19**
 
 | US-ID | Function |
 | --- | --- |
@@ -30,7 +30,7 @@ Week 2
 | US 08.02.01 | Remove photos |
 | US 08.03.01 | View photos |
 
-Week 3
+### **Week 1 || 25/03/19 - 01/04/19**
 
 | US-ID | Function |
 | --- | --- |
